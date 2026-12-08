@@ -1,0 +1,116 @@
+{
+  "full": {
+    "mode": "full",
+    "watermark_before": 0,
+    "watermark_after": 240,
+    "change_events": 240,
+    "distinct_keys": {
+      "customers": 40,
+      "sales": 200
+    },
+    "reconciliation": {
+      "customers": {
+        "source_count": 40,
+        "target_count": 40,
+        "exact_match": true
+      },
+      "sales": {
+        "source_count": 200,
+        "target_count": 200,
+        "exact_match": true
+      },
+      "revenue": {
+        "source_cents": 1588700,
+        "target_cents": 1588700,
+        "match": true
+      },
+      "foreign_keys_valid": true,
+      "passed": true
+    }
+  },
+  "incremental": {
+    "mode": "incremental",
+    "watermark_before": 240,
+    "watermark_after": 246,
+    "change_events": 6,
+    "distinct_keys": {
+      "customers": 2,
+      "sales": 4
+    },
+    "reconciliation": {
+      "customers": {
+        "source_count": 41,
+        "target_count": 41,
+        "exact_match": true
+      },
+      "sales": {
+        "source_count": 201,
+        "target_count": 201,
+        "exact_match": true
+      },
+      "revenue": {
+        "source_cents": 1625289,
+        "target_cents": 1625289,
+        "match": true
+      },
+      "foreign_keys_valid": true,
+      "passed": true
+    }
+  },
+  "replay": {
+    "mode": "incremental",
+    "watermark_before": 246,
+    "watermark_after": 246,
+    "change_events": 0,
+    "distinct_keys": {
+      "customers": 0,
+      "sales": 0
+    },
+    "reconciliation": {
+      "customers": {
+        "source_count": 41,
+        "target_count": 41,
+        "exact_match": true
+      },
+      "sales": {
+        "source_count": 201,
+        "target_count": 201,
+        "exact_match": true
+      },
+      "revenue": {
+        "source_cents": 1625289,
+        "target_cents": 1625289,
+        "match": true
+      },
+      "foreign_keys_valid": true,
+      "passed": true
+    }
+  },
+  "regional_kpis": [
+    {
+      "region": "Central",
+      "sales": 50,
+      "revenue_cents": 396850
+    },
+    {
+      "region": "East",
+      "sales": 7,
+      "revenue_cents": 68348
+    },
+    {
+      "region": "North",
+      "sales": 45,
+      "revenue_cents": 367665
+    },
+    {
+      "region": "South",
+      "sales": 50,
+      "revenue_cents": 403700
+    },
+    {
+      "region": "West",
+      "sales": 49,
+      "revenue_cents": 388726
+    }
+  ]
+}

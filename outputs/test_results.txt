@@ -1,0 +1,11 @@
+test_full (test_migration.MigrationTests.test_full) ... ok
+test_incremental_insert_update_delete (test_migration.MigrationTests.test_incremental_insert_update_delete) ... ok
+test_parent_delete (test_migration.MigrationTests.test_parent_delete) ... ok
+test_reconciliation_detects_tampering (test_migration.MigrationTests.test_reconciliation_detects_tampering) ... ok
+test_replay (test_migration.MigrationTests.test_replay) ... ok
+test_rollback_and_retry (test_migration.MigrationTests.test_rollback_and_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.023s
+
+OK
